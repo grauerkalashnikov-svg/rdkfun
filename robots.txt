@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /favicon/site.webmanifest
+
+Sitemap: https://rusvolcorps.fun/sitemap.xml
